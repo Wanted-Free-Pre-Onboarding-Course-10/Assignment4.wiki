@@ -51,6 +51,7 @@
 
 - 생성 일시, 수정 일시
 생성과 수정은 시간도 적혀야하기에 DATETIME이 아닌 TIMESTAMP를 이용하기로 결정하였다.
+**그러나 sqlite에는 timestamp가 없어서 DATETIME을 사용하기로 결정** (개발중 변경된 사항)
 
 - PK 타입
 auto increment옵션을 사용할건데 sqlite3에선 INTEGER로하여야 auto increment타입이 가능하다고한다. 데이터가 20억건 이상 찍히지 않을거라 생각했기에 INTEGER로 하였다.
