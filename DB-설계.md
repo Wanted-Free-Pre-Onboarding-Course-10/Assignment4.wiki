@@ -63,6 +63,9 @@ auto increment옵션을 사용할건데 sqlite3에선 INTEGER로하여야 auto i
 - Deposit 테이블의 withdraw_id FK와 Withdraw테이블의 deposit_id의 FK
 NULL이면 단순히 내 계좌에 입금한 거래내역과, 내 계좌에서 출금한 거래내역을 나타낼 것이고 NULL이 아니면 송금한 거래내역과 송금받은 거래내역을 나타낼수 있어야 하기에 NOT NULL이 아닌 NULL제약조건을 이용하였다.
 
+- Account테이블의 account_number칼럼 제약조건
+은행이 다르더라도 계좌번호는 유일하다. 그렇기에 unique 제약조건을 걸었다.
+
 ### 칼럼 default값
 - PK
 auto increment를 사용하였다.
